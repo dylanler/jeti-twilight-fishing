@@ -245,7 +245,7 @@ export function interfaceFor(game: Fishing, canvas: HTMLCanvasElement) {
     landingTouch = pointer !== null
     catchInfo = fish
     modal(
-      `<div class="tag">${fish.fresh ? 'New discovery' : fish.record ? 'Personal best' : 'Dapat lagi!'}</div>
+      `<div class="tag">${fish.fresh ? 'New discovery' : fish.record ? 'Personal best' : 'Another catch!'}</div>
        <div class="illust">${art(fish.id)}</div>
        <h2 id="title">${fish.name}</h2>
        <h3>${fish.tier}${fish.kg ? ' · ' + weight(fish.kg) : ''}</h3>
